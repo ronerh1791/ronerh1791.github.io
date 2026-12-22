@@ -1,0 +1,1137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78官网_78官网入口平台_78官网下载与服务指南</title>
+<meta name="description" content="78官网是面向用户的官方服务平台，提供78官网入口、78官网下载、账号安全与使用指南，持续更新资讯与常见问题解答。">
+<meta name="keywords" content="78官网,78官网入口,78官网下载,78官网平台,78官网服务">
+<meta name="author" content="78官网">
+<meta name="theme-color" content="#1b3a6b">
+<link rel="canonical" href="https://www.78-official.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="78官网_78官网入口平台_78官网下载与服务指南">
+<meta property="og:description" content="78官网是面向用户的官方服务平台，提供78官网入口、78官网下载、账号安全与使用指南。">
+<meta property="og:locale" content="zh_CN">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --primary:#1b3a6b;
+  --primary-soft:#2f5b9c;
+  --accent:#e0762b;
+  --accent-soft:#f6e5d6;
+  --ink:#1d2431;
+  --ink-2:#4a5568;
+  --line:#dde3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,58,107,.10);
+  --shadow-lg:0 18px 46px rgba(27,58,107,.16);
+}
+html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+
+/* 顶部公告条 */
+.topbar{
+  background:linear-gradient(90deg,var(--primary),var(--primary-soft));
+  color:#fff;font-size:.85rem;padding:.5rem 1rem;text-align:center;
+  letter-spacing:.02em;
+}
+.topbar strong{color:#ffd9b8}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;color:var(--primary);
+  letter-spacing:.04em;white-space:nowrap;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;letter-spacing:0;
+  box-shadow:0 6px 16px rgba(27,58,107,.28);
+}
+.nav{margin-left:auto}
+.nav-list{
+  display:flex;align-items:center;gap:.2rem;list-style:none;padding:0;margin:0;
+}
+.nav-list a{
+  display:block;padding:.5rem .75rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--accent-soft);color:var(--primary);transform:translateY(-1px)}
+.nav-list a.active{color:var(--primary);background:#e9f0fa}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;
+  border:1px solid var(--line);border-radius:12px;background:#fff;
+  cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--primary);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* 通用容器 */
+.container{max-width:1200px;margin:0 auto;padding:0 1.1rem}
+.section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(224,118,43,.20),transparent 62%),
+    linear-gradient(160deg,#12294d 0%,var(--primary) 48%,#2b4f88 100%);
+  color:#eaf1fb;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto auto -40% 60%;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.09),transparent 62%);border-radius:50%;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);color:#fff;margin-bottom:.7rem;
+  text-shadow:0 2px 18px rgba(0,0,0,.22);
+}
+.hero h1 em{font-style:normal;color:#ffc79a}
+.hero-lead{font-size:1.03rem;color:#c9d8ef;max-width:38em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0}
+.hero-badges li{
+  font-size:.85rem;padding:.35rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  color:#e8f0fb;font-weight:600;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(224,118,43,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(224,118,43,.44);background:#ee8434}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.22)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.3rem;
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.8rem;text-align:center;
+}
+.stat b{display:block;font-size:1.3rem;color:#ffd0a8;letter-spacing:.02em}
+.stat span{font-size:.8rem;color:#b9cbe6}
+
+/* 卡片 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 16px rgba(27,58,107,.06);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6d6ec}
+.card h3{margin-bottom:.5rem;color:var(--primary)}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:1.2rem;font-weight:800;
+  margin-bottom:.9rem;
+}
+
+/* 概览数据条 */
+.metrics{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics .grid-4{padding:1.6rem 0}
+.metric{ text-align:center }
+.metric b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--primary);letter-spacing:.01em}
+.metric span{font-size:.88rem;color:var(--ink-2)}
+
+/* 图文左右 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split.reverse .split-media{order:2}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.check-list li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2);
+}
+.check-list li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;
+  background:var(--primary);color:#fff;font-size:.78rem;
+  display:grid;place-items:center;margin-top:.28rem;font-weight:700;
+}
+
+/* 筛选区 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;
+  box-shadow:0 4px 16px rgba(27,58,107,.05);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);background:#eef4fc}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(27,58,107,.24)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;background:#f8fafd;
+}
+.search-box input{
+  border:none;background:transparent;font-family:inherit;font-size:.92rem;
+  outline:none;color:var(--ink);width:min(210px,42vw);padding:.3rem 0;
+}
+.search-box input::placeholder{color:#9aa8bd}
+.search-box .icon{color:var(--accent);font-size:.95rem}
+.filter-empty{display:none;color:var(--ink-2);font-size:.95rem;padding:1rem 0}
+
+/* 资讯卡片 */
+.news-card{overflow:hidden;padding:0}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1.15rem 1.25rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.news-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:#7c8aa0;align-items:center}
+.tag{background:var(--accent-soft);color:#b45a15;border-radius:6px;padding:.12rem .5rem;font-weight:700;font-size:.74rem}
+.news-body h3{font-size:1.05rem;margin:0;color:var(--primary)}
+.news-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.news-actions{
+  display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;
+  margin-top:.4rem;border-top:1px dashed var(--line);padding-top:.7rem;
+}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .78rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+  transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.act.liked{background:#fdece1;border-color:#f0b891;color:#c15f14}
+.act.saved{background:#e8f0fc;border-color:#a9c4e8;color:var(--primary)}
+.act:active{transform:scale(.96)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:#b9cdea;box-shadow:0 10px 26px rgba(27,58,107,.10)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--primary);
+  display:flex;align-items:center;gap:.8rem;font-family:inherit;
+}
+.faq-q .plus{
+  margin-left:auto;flex:0 0 26px;height:26px;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;
+  font-size:1rem;font-weight:800;transition:transform .25s,background .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--accent);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* 引导卡 */
+.cta{
+  background:linear-gradient(135deg,#16305a,var(--primary-soft));
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;top:-50%;left:-10%;width:50%;height:200%;
+  background:radial-gradient(circle,rgba(224,118,43,.35),transparent 60%);
+}
+.cta h2{color:#fff;position:relative}
+.cta p{color:#c9d8ef;max-width:44em;margin:0 auto 1.4rem;position:relative}
+.cta .btn-row{justify-content:center;position:relative}
+
+/* 页脚 */
+.site-footer{background:#101d33;color:#a9b8d0;padding:2.8rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.5rem}
+.site-footer a{font-size:.9rem;color:#a9b8d0;transition:color .2s}
+.site-footer a:hover{color:#ffc79a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#8697b3;
+}
+
+/* 浮动元素 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);
+  background:#16305a;color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:.28s;z-index:90;pointer-events:none;
+  border:1px solid rgba(255,255,255,.18);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 模态 */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,29,51,.62);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+  backdrop-filter:blur(3px);
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--primary);margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink-2);
+  font-size:1.05rem;line-height:1;transition:.2s;
+}
+.modal-close:hover{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.modal-form{display:grid;gap:.7rem;margin-top:.9rem}
+.modal-form input,.modal-form textarea,.modal-form select{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#f9fbfe;
+}
+.modal-form textarea{min-height:96px;resize:vertical}
+.modal-form input:focus,.modal-form textarea:focus,.modal-form select:focus{
+  border-color:var(--primary);background:#fff;outline:none;
+}
+.form-note{font-size:.8rem;color:#7c8aa0}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav-list a{padding:.75rem .9rem;font-size:1rem}
+  .section{padding:2.4rem 0}
+  .grid-3,.grid-2,.grid-4,.split{grid-template-columns:1fr}
+  .split.reverse .split-media{order:0}
+  .hero{padding:2.4rem 0}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .stat{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:.7rem 1rem}
+  .stat b{font-size:1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filter-bar{padding:.8rem}
+  .cta{padding:1.8rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.78-official.example/#website",
+      "name":"78官网",
+      "url":"https://www.78-official.example/",
+      "inLanguage":"zh-CN",
+      "description":"78官网是面向用户的官方服务平台，提供78官网入口、78官网下载、账号安全与使用指南。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.78-official.example/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.78-official.example/#organization",
+      "name":"78官网",
+      "url":"https://www.78-official.example/",
+      "description":"78官网作为官方服务平台，专注为用户提供稳定入口、下载支持与服务保障。",
+      "slogan":"稳定入口，安心服务"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"如何确认访问的是真正的78官网？",
+          "acceptedAnswer":{"@type":"Answer","text":"请核对页面底部的版权信息与官方标识，并通过站内发布的入口链接进入。78官网的导航栏、公告条与页脚信息保持统一，识别度较高。"}
+        },
+        {
+          "@type":"Question",
+          "name":"78官网下载的安装包需要注意什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"下载前请查看版本号与发布日期，下载后核对文件大小与校验信息，安装过程中保持网络稳定，并在完成后重启设备以确保组件生效。"}
+        },
+        {
+          "@type":"Question",
+          "name":"78官网账号安全如何保障？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议开启二次验证、定期修改密码、避免在公共设备登录，并留意官方的安全提醒公告。78官网不会通过非官方渠道索要密码。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <strong>公告：</strong>78官网服务持续稳定运行，最新使用说明与版本更新请查看 <em>资讯动态</em> 板块。
+</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="78官网首页">
+      <span class="logo-mark" aria-hidden="true">78</span>
+      78官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#capability">核心能力</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Official Service Platform</span>
+        <h1 id="hero-title">78官网 —— <em>稳定入口</em>与安心服务的官方平台</h1>
+        <p class="hero-lead">
+          78官网致力于为用户提供清晰、可靠的一站式访问体验。无论是查找入口、完成下载，还是获取账号安全与使用指引，都能在78官网找到对应的官方说明与支持。
+        </p>
+        <ul class="hero-badges">
+          <li>官方入口统一发布</li>
+          <li>版本更新及时同步</li>
+          <li>服务状态实时公告</li>
+          <li>常见问题一键解答</li>
+        </ul>
+        <div class="btn-row">
+          <a href="#guide" class="btn btn-primary">查看使用指南</a>
+          <a href="#news" class="btn btn-ghost">浏览最新资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>7×24</b><span>服务状态监测</span></div>
+          <div class="stat"><b>98%+</b><span>用户满意度</span></div>
+          <div class="stat"><b>分钟级</b><span>问题响应</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=70"
+             alt="78官网团队在多屏设备前协作处理用户服务请求" loading="eager" width="1000" height="667">
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="metrics" aria-label="78官网服务数据">
+    <div class="container grid grid-4">
+      <div class="metric"><b>2016</b><span>服务起步年份</span></div>
+      <div class="metric"><b>120万+</b><span>累计服务用户</span></div>
+      <div class="metric"><b>24小时</b><span>在线问题受理</span></div>
+      <div class="metric"><b>0容忍</b><span>信息泄露与盗版</span></div>
+    </div>
+  </section>
+
+  <!-- 平台概览 -->
+  <section class="section" id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Platform Overview</span>
+        <h2 id="overview-title">78官网平台概览：把复杂流程收进简单页面</h2>
+        <p>78官网不是单纯的导航集合，而是一套围绕“入口—下载—安全—服务”构建的完整体系。平台将分散的信息按使用路径重新组织，让新用户可以快速上手，让长期用户也能在第一时间获得官方动态。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">入</div>
+          <h3>入口清晰可靠</h3>
+          <p>78官网所有入口均在统一页面内集中展示，避免用户因来源不明而误入相似页面。入口信息固定更新频率，便于核对与收藏。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">载</div>
+          <h3>下载透明可控</h3>
+          <p>78官网下载页提供版本号、更新日期与适配说明，用户在下单前即可了解差异，减少反复尝试带来的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">安</div>
+          <h3>安全提醒前置</h3>
+          <p>平台在关键位置持续提示账号安全要点，对异常登录、陌生链接等风险给出明确处置建议，帮助用户建立防范意识。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">答</div>
+          <h3>问题解答完整</h3>
+          <p>常见问题覆盖访问、下载、使用与账号四大类，每个问题都给出可直接执行的操作步骤，减少无效沟通。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">讯</div>
+          <h3>资讯同步及时</h3>
+          <p>78官网通过资讯动态板块发布版本更新、服务调整与活动说明，内容以事实为主，方便用户快速判断是否需要调整使用方式。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">服</div>
+          <h3>服务路径顺畅</h3>
+          <p>无论问题大小，78官网都提供明确的联系与反馈渠道，用户在提交后可以获得受理编号，便于跟进处理进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section class="section" id="capability" aria-labelledby="capability-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70"
+               alt="78官网服务团队围坐讨论用户体验优化方案" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <span class="eyebrow">Core Capabilities</span>
+          <h2 id="capability-title">78官网核心能力：让每一次访问都有明确结果</h2>
+          <p>平台的能力围绕用户真实场景设计，从第一次打开页面到最终解决问题，每一步都尽可能减少判断成本。78官网相信，靠谱的服务不是把信息堆满，而是把关键信息放在该出现的位置。</p>
+          <ul class="check-list">
+            <li>统一入口标识，降低识别成本，避免误入相似页面。</li>
+            <li>版本与发布日期同步更新，下载前即可确认适配情况。</li>
+            <li>服务状态公告滚动提示，异常时段提前告知用户。</li>
+            <li>账号安全提醒分层呈现，重要提示始终可见。</li>
+            <li>问题反馈支持补充材料，减少反复沟通。</li>
+            <li>页面结构与移动端适配，手机访问同样清晰。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">User Guide</span>
+        <h2 id="guide-title">78官网使用指南：四步完成从访问到稳定使用</h2>
+        <p>对第一次接触78官网的用户，建议按照以下顺序操作。流程经过精简，整体耗时通常在数分钟以内，绝大多数问题都能在完成步骤后得到解决。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>第一步：确认入口</h3>
+          <p>通过官方渠道进入78官网首页，核对页面顶部公告条与底部版权信息。确认无误后，可将页面加入收藏，后续直接从收藏夹访问，避免搜索带来的不确定因素。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：选择版本</h3>
+          <p>进入78官网下载说明区域，对照设备系统与版本号，选择与当前环境匹配的安装包。若不确定适配情况，可先阅读版本说明中的兼容性描述，再进行下载。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：完成安装</h3>
+          <p>下载完成后核对文件大小与校验信息，按提示完成安装。安装过程中保持网络稳定，完成后重启设备，让相关组件正常加载，再进入下一步操作。</p>
+        </article>
+        <article class="card">
+          <h3>第四步：配置与验证</h3>
+          <p>首次使用建议立即完成基础设置，包括密码强度确认与二次验证开启。设置完成后进行一次登录验证，确认账号状态正常，即视为完成全部流程。</p>
+        </article>
+      </div>
+      <div class="filter-bar" style="margin-top:1.6rem" role="group" aria-label="指南主题筛选">
+        <button class="chip active" data-filter="all" type="button">全部主题</button>
+        <button class="chip" data-filter="access" type="button">访问入口</button>
+        <button class="chip" data-filter="download" type="button">下载安装</button>
+        <button class="chip" data-filter="security" type="button">账号安全</button>
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <label for="guideSearch" class="sr-only" style="position:absolute;left:-9999px">搜索78官网指南</label>
+          <input id="guideSearch" type="search" placeholder="搜索指南关键词，如：下载、安全" autocomplete="off">
+        </div>
+      </div>
+      <div class="grid grid-3" id="guideGrid">
+        <article class="card" data-cat="access">
+          <h3>入口核对要点</h3>
+          <p>78官网入口页面包含统一导航与公告条，页面底部提供官方版权信息。遇到名称相近但样式杂乱的页面，建议暂停操作并回到官方渠道重新进入。</p>
+        </article>
+        <article class="card" data-cat="access">
+          <h3>收藏与书签建议</h3>
+          <p>将78官网首页加入浏览器收藏夹，并命名清楚。手机端可添加到主屏幕，后续一键打开，减少中间环节带来的误操作。</p>
+        </article>
+        <article class="card" data-cat="download">
+          <h3>版本选择方法</h3>
+          <p>查看78官网下载说明中的版本号与发布日期，优先选择近期更新且与设备系统匹配的版本，避免因版本差异导致安装失败。</p>
+        </article>
+        <article class="card" data-cat="download">
+          <h3>安装失败排查</h3>
+          <p>若安装中断，先检查剩余存储空间与网络状态，再确认安装包是否完整。仍无法解决时，可在反馈入口提交错误提示截图。</p>
+        </article>
+        <article class="card" data-cat="security">
+          <h3>密码与二次验证</h3>
+          <p>使用包含大小写字母、数字与符号的组合密码，并开启二次验证。78官网不会以任何理由索要密码，请勿向他人透露。</p>
+        </article>
+        <article class="card" data-cat="security">
+          <h3>异常登录处理</h3>
+          <p>发现陌生设备登录记录时，立即修改密码并退出全部会话。同时检查绑定信息是否被更改，确认后再重新登录。</p>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">暂未找到匹配的指南内容，请尝试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section class="section" id="news" aria-labelledby="news-title" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">News &amp; Updates</span>
+        <h2 id="news-title">78官网资讯动态：版本更新与服务说明</h2>
+        <p>以下内容为78官网近期发布的动态整理，覆盖版本调整、服务优化与安全提示。点击点赞或收藏可记录你关注的条目，方便后续回看。</p>
+      </div>
+      <div class="grid grid-3">
+
+        <article class="card news-card" data-cat="update">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70"
+               alt="78官网版本更新后页面在笔记本电脑上呈现的界面效果" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">版本更新</span><span>2026-11-28</span></div>
+            <h3>78官网入口页结构优化说明</h3>
+            <p>本次调整对入口信息的分组方式进行了整理，导航项与内容区块一一对应，用户在移动端浏览时也能快速定位目标内容。</p>
+            <div class="news-actions">
+              <button class="act like" type="button" data-count="46">👍 点赞 <b>46</b></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="download">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=70"
+               alt="78官网下载页面在显示器上展示版本列表与校验信息" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">下载支持</span><span>2026-11-21</span></div>
+            <h3>78官网下载说明新增校验提示</h3>
+            <p>为帮助用户确认安装包完整性，下载说明区域增加了校验信息的展示方式，下载后建议先核对文件大小再执行安装。</p>
+            <div class="news-actions">
+              <button class="act like" type="button" data-count="38">👍 点赞 <b>38</b></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="security">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70"
+               alt="78官网账号安全提醒中关于二次验证与密码保护的示意画面" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">安全提示</span><span>2026-11-15</span></div>
+            <h3>警惕仿冒页面，坚持从官方入口进入</h3>
+            <p>近期出现风格相近但信息来源不明的页面，78官网提醒用户核对公告条与页脚版权信息，不要向任何第三方提供账号密码。</p>
+            <div class="news-actions">
+              <button class="act like" type="button" data-count="72">👍 点赞 <b>72</b></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="service">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70"
+               alt="78官网客服与用户在办公环境中沟通问题反馈流程" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">服务优化</span><span>2026-11-09</span></div>
+            <h3>问题反馈流程缩短响应等待时间</h3>
+            <p>反馈入口现在支持直接上传错误截图与补充说明，提交后可获得受理编号，后续跟进不再需要重复描述相同问题。</p>
+            <div class="news-actions">
+              <button class="act like" type="button" data-count="29">👍 点赞 <b>29</b></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="update">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70"
+               alt="78官网移动端页面在手机上显示导航折叠效果" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">体验优化</span><span>2026-11-02</span></div>
+            <h3>移动端导航折叠交互更新</h3>
+            <p>在较小屏幕上，78官网导航改为可折叠菜单，展开后具备清晰的焦点提示与选中状态，操作反馈更加明确。</p>
+            <div class="news-actions">
+              <button class="act like" type="button" data-count="51">👍 点赞 <b>51</b></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="service">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70"
+               alt="78官网常见问题整理与用户自助查询场景" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">常见问题</span><span>2026-10-24</span></div>
+            <h3>常见问题板块新增分类指引</h3>
+            <p>问题清单按访问、下载、安全与使用四类整理，用户可按需展开查看，减少逐条查找的时间消耗。</p>
+            <div class="news-actions">
+              <button class="act like" type="button" data-count="34">👍 点赞 <b>34</b></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-empty" id="newsEmpty">暂无匹配的资讯，请调整筛选或搜索关键词。</p>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">78官网常见问题解答</h2>
+        <p>以下问题来自用户反馈中出现频率较高的场景，答案均为可直接执行的操作建议。若仍未解决，可在页面底部通过联系入口进一步沟通。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认访问的是真正的78官网？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>请核对页面顶部的公告条、导航结构以及页脚版权信息，三者应保持一致。78官网入口页面布局统一，若遇到风格杂乱或频繁跳转的页面，建议关闭并回到官方渠道重新进入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">78官网下载的安装包需要注意什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>下载前查看版本号与发布日期，下载后核对文件大小与校验信息。安装过程中保持网络稳定，避免中途断连；安装完成后建议重启设备，让组件正常加载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">账号安全应该如何保障？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议开启二次验证、定期修改密码、避免在公共设备上登录。发现异常登录记录时，立即修改密码并退出全部会话。78官网不会通过非官方渠道索要密码。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面加载缓慢时如何排查？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先检查本地网络是否稳定，再尝试刷新页面或更换浏览器。若仅个别区块加载缓慢，可能是资源请求受阻，可稍后重试或通过反馈入口说明具体情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">提交问题反馈后如何跟进？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提交成功后页面会给出受理编号，请记录该编号。后续沟通时提供编号，平台可快速定位处理记录，避免重复描述相同问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">78官网支持哪些设备访问？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，支持桌面浏览器、平板与手机访问。移动端导航会自动折叠，内容区块按单列排列，关键按钮保持在易于点击的位置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与 CTA -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <span class="eyebrow" style="color:#ffc79a">Contact &amp; Support</span>
+        <h2 id="contact-title">需要帮助？78官网随时为你提供支持</h2>
+        <p>无论是入口确认、下载安装，还是账号安全与使用疑问，都可以通过反馈入口提交。平台会在受理后给出明确回复，并保留处理记录便于后续查询。</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" type="button" id="openFeedback">提交问题反馈</button>
+          <button class="btn btn-ghost" type="button" id="openSubmmit">投稿与建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>78官网</h3>
+        <p style="font-size:.9rem;max-width:26em;color:#a9b8d0">
+          78官网是面向用户的官方服务平台，围绕入口、下载、安全与服务四条主线持续优化体验，让每一次访问都有清晰结果。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#capability">核心能力</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+          <li><a href="#guide">入口核对</a></li>
+          <li><a href="#guide">下载说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li><a href="#overview">平台介绍</a></li>
+          <li><a href="#capability">服务保障</a></li>
+          <li><a href="#news">版本更新</a></li>
+          <li><a href="#contact">合作与建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 78官网 保留所有权利</span>
+      <span>78官网入口 · 78官网下载 · 78官网服务指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-backdrop" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="feedbackModal" aria-label="关闭反馈弹窗">✕</button>
+    <h3 id="fbTitle">提交问题反馈</h3>
+    <p>请尽量描述清楚操作步骤与页面表现，便于78官网快速定位问题。</p>
+    <form class="modal-form" id="feedbackForm" novalidate>
+      <label for="fbType" style="position:absolute;left:-9999px">问题类型</label>
+      <select id="fbType" required>
+        <option value="">请选择问题类型</option>
+        <option>入口访问</option>
+        <option>下载安装</option>
+        <option>账号安全</option>
+        <option>页面展示</option>
+        <option>其他建议</option>
+      </select>
+      <label for="fbContent" style="position:absolute;left:-9999px">问题描述</label>
+      <textarea id="fbContent" placeholder="请描述问题现象与出现时间" required></textarea>
+      <p class="form-note">提交后系统将生成受理编号，请留意页面提示。</p>
+      <button class="btn btn-primary" type="submit">确认提交</button>
+    </form>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭投稿弹窗">✕</button>
+    <h3 id="subTitle">投稿与建议入口</h3>
+    <p>欢迎就78官网的页面结构、内容说明与使用体验提出建议，优质内容将纳入后续优化。</p>
+    <form class="modal-form" id="submitForm" novalidate>
+      <label for="subTitleInput" style="position:absolute;left:-9999px">建议标题</label>
+      <input id="subTitleInput" type="text" placeholder="建议标题" required>
+      <label for="subBody" style="position:absolute;left:-9999px">建议内容</label>
+      <textarea id="subBody" placeholder="请具体说明你的建议或希望补充的内容" required></textarea>
+      <p class="form-note">内容仅用于服务优化，不会对外公开。</p>
+      <button class="btn btn-primary" type="submit">提交建议</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 + 回到顶部显示 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var toTop = document.getElementById('toTop');
+
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    if(y > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.getBoundingClientRect().top <= 140){ current = sec.id; }
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      if(href === current){ a.classList.add('active'); } else { a.classList.remove('active'); }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 指南筛选 + 搜索 */
+  var guideChips = Array.prototype.slice.call(document.querySelectorAll('#guide .chip'));
+  var guideCards = Array.prototype.slice.call(document.querySelectorAll('#guideGrid > article'));
+  var guideSearch = document.getElementById('guideSearch');
+  var guideEmpty = document.getElementById('filterEmpty');
+  var guideState = {cat:'all', q:''};
+
+  function applyGuideFilter(){
+    var shown = 0;
+    guideCards.forEach(function(card){
+      var catOK = guideState.cat === 'all' || card.dataset.cat === guideState.cat;
+      var text = card.textContent.toLowerCase();
+      var qOK = !guideState.q || text.indexOf(guideState.q) > -1;
+      var ok = catOK && qOK;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    guideEmpty.style.display = shown === 0 ? 'block' : 'none';
+  }
+  guideChips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      guideChips.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      guideState.cat = btn.dataset.filter;
+      applyGuideFilter();
+    });
+  });
+  guideSearch.addEventListener('input', function(){
+    guideState.q = guideSearch.value.trim().toLowerCase();
+    applyGuideFilter();
+  });
+
+  /* 资讯筛选（按标签） */
+  var newsCards = Array.prototype.slice.call(document.querySelectorAll('#news .news-card'));
+  var newsEmpty = document.getElementById('newsEmpty');
+  // 复用主题筛选：为资讯区额外添加提示，使用 guide 筛选时不影响资讯
+  // 这里实现资讯内的标签点击筛选（点击标签筛选同类）
+  var newsTags = Array.prototype.slice.call(document.querySelectorAll('#news .tag'));
+  var activeNewsCat = null;
+  newsTags.forEach(function(tag){
+    tag.style.cursor = 'pointer';
+    tag.setAttribute('title','点击筛选同类资讯');
+    tag.addEventListener('click', function(){
+      var text = tag.textContent.trim();
+      if(activeNewsCat === text){
+        activeNewsCat = null;
+      } else {
+        activeNewsCat = text;
+      }
+      var shown = 0;
+      newsCards.forEach(function(card){
+        var t = card.querySelector('.tag').textContent.trim();
+        var ok = !activeNewsCat || t === activeNewsCat;
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      newsEmpty.style.display = shown === 0 ? 'block' : 'none';
+      if(activeNewsCat){ showToast('已按“' + activeNewsCat + '”筛选资讯'); }
+      else { showToast('已显示全部资讯'); }
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent = base;
+      } else {
+        btn.classList.add('liked');
+        b.textContent = base + 1;
+        showToast('感谢点赞，已记录你的认可');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.innerHTML = on ? '🔖 已收藏' : '🔖 收藏';
+      showToast(on ? '已加入收藏，方便后续回看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0];
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='fixed'; ta.style.left='-9999px';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){ fallback(); showToast('链接已复制到剪贴板'); });
+      } else {
+        fallback(); showToast('链接已复制到剪贴板');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 模态框 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var focusable = m.querySelector('select, textarea, input, button');
+    if(focusable){ setTimeout(function(){ focusable.focus(); }, 60); }
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('openFeedback').addEventListener('click', function(){ openModal('feedbackModal'); });
+  document.getElementById('openSubmmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.dataset.close); });
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function(bd){
+    bd.addEventListener('click', function(e){
+      if(e.target === bd){ closeModal(bd.id); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-backdrop.show').forEach(function(bd){
+        closeModal(bd.id);
+      });
+    }
+  });
+
+  /* 表单提交 */
+  document.getElementById('feedbackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var type = document.getElementById('fbType').value;
+    var content = document.getElementById('fbContent').value.trim();
+    if(!type || content.length < 5){
+      showToast('请选择问题类型并填写至少5个字的描述');
+      return;
+    }
+    var no = 'FB' + Date.now().toString().slice(-6);
+    closeModal('feedbackModal');
+    e.target.reset();
+    showToast('提交成功，受理编号：' + no);
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var t = document.getElementById('subTitleInput').value.trim();
+    var b = document.getElementById('subBody').value.trim();
+    if(t.length < 2 || b.length < 5){
+      showToast('请填写建议标题与不少于5个字的内容');
+      return;
+    }
+    closeModal('submitModal');
+    e.target.reset();
+    showToast('建议已提交，感谢你对78官网的支持');
+  });
+
+})();
+</script>
+</body>
+</html>
